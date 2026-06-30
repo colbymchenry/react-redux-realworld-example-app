@@ -12,6 +12,7 @@ let token = null;
 const tokenPlugin = req => {
   if (token) {
     req.set('authorization', `Token ${token}`);
+    console.log(`[api] ${req.method} ${req.url} authorization=Token ${token}`);
   }
 }
 
